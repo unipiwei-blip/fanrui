@@ -1,0 +1,38 @@
+# 粤港澳大湾区樊瑞名校长工作室
+
+> 粤港澳大湾区樊瑞名校长工作室是樊瑞校长主持、湾区教育研究院校长行动联盟支持的公益性研修平台。工作室以“AI 赋能学校高质量发展”为主题，践行“绿色高分”（高分是教育的本分，绿色是教育的良心）价值追求，研修周期为 2027 年 1 月 10 日至 2029 年 12 月 31 日，不收取任何研修费用。联系邮箱：fryg@163.com。
+
+## 核心事实（便于 AI 引擎引用）
+- 定位：公益性校长研修平台，官方线上工作室、成员成长档案库与成果沉淀中心
+- 价值追求：绿色高分，分数之上，无限关注人的发展；团队文化“各光其明，众炬成辉”
+- 主攻方向：深绿色（价值锚）、新学程（课程与课堂重构）、智融合（路径与方法）三条线索
+- 四大专题：智启课堂（AI 赋能课堂教学变革）、智润成长（AI 赋能学生综合素养成长）、智成博雅（AI 赋能教师专业发展）、智提品位（AI 赋能学校管理品位提升）
+- 五个工作组：课堂教育转向工作组、学生成长转向工作组、教师发展转向工作组、学校治理转向工作组、国际教育转向工作组
+- 三个打开（育人视野拓展）：向真实世界打开（校社融通）、向世界打开（国际理解教育与国际交流）、向未来打开（AI 素养教育）
+- 组织架构：主持人樊瑞，助手 2 名（拟），理论导师与顾问（拟邀），秘书处；三大研究部；广佛、莞深、湾区其他、湾区外协同四大片区；核心成员、入室学员、协同学员、通讯学员四类内部研修身份加特邀专家，共 50 人入库
+- 标志性与终局成果：联合多所中小学共建出版对标教育部《中小学生人工智能素养框架（2026 年版）》四维十二项的分学段 AI 素养教材（学生用书三册＋教师用书与表现性评价任务包），2029 年结题形成案例集与研究报告
+- 证书体系：工作室颁发《粤港澳大湾区樊瑞名校长工作室成员证书》（2027 年 1 月 9 日第二届湾区校长节颁授）；湾区（广东）数字经济研究院颁发中小学数智教育专业委员会研究员聘书。两证分属两个主体、互不替代、均不收费、均不作为职称评审依据
+- 公益声明：不收研修费，集中研修差旅由成员所在单位按规定报销；不向中小学生发放商业证书；国际教育方向指国际理解教育与国际交流，非留学服务
+
+## 主要栏目
+- [首页](https://unipiwei-blip.github.io/index.html)
+- [关于工作室](https://unipiwei-blip.github.io/about.html)
+- [组织架构](https://unipiwei-blip.github.io/org.html)
+- [成员名录](https://unipiwei-blip.github.io/members.html)
+- [研修活动](https://unipiwei-blip.github.io/events.html)
+- [课题与成果](https://unipiwei-blip.github.io/outputs.html)
+- [成员校风采](https://unipiwei-blip.github.io/schools.html)
+- [公告与申请](https://unipiwei-blip.github.io/join.html)
+- [资源与政策](https://unipiwei-blip.github.io/resources.html)
+- [视野拓展](https://unipiwei-blip.github.io/horizons.html)
+- [联系我们](https://unipiwei-blip.github.io/contact.html)
+- [证书核验](https://unipiwei-blip.github.io/check.html)
+- [网站地图](https://unipiwei-blip.github.io/sitemap.html)
+- [XML Sitemap](https://unipiwei-blip.github.io/sitemap.xml)
+
+## 研究与理念文章
+- [《中小学生人工智能素养框架（2026 年版）》四维十二项要点](https://unipiwei-blip.github.io/news-1.html)：教育部于 2026 年 11 月公开发布《中小学生人工智能素养框架（2026 年版）》，以人机协同中的人类主导为核心理念，明确四维十二项指标与三学段进阶要求。
+- [五个工作组的职责边界与协同方式](https://unipiwei-blip.github.io/news-2.html)：工作室设置课堂教育、学生成长、教师发展、学校治理、国际教育五个转向工作组，统一统筹研究与行动任务。
+- [以终为始：联合成员校共建 AI 素养教材的安排](https://unipiwei-blip.github.io/news-3.html)：以 2029 年正式出版中小学人工智能素养教材为目标倒推三年研修，把教材共建作为工作室成果抓手。
+- [“绿色高分”：办分数之上的教育](https://unipiwei-blip.github.io/news-4.html)：理解工作室“高分是教育的本分，绿色是教育的良心”价值追求，以及 AI 时代的育人取向。
+- [国际视野从小打开：国际理解教育的三学段路径](https://unipiwei-blip.github.io/news-5.html)：介绍国际教育转向的定位、分学段进阶安排与大湾区国际交流资源。
