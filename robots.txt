@@ -28,5 +28,5 @@ Allow: /
 User-agent: Bytespider
 Allow: /
 
-Host: unipiwei-blip.github.io
-Sitemap: https://unipiwei-blip.github.io/sitemap.xml
+Host: fanrui.baydea.com
+Sitemap: https://fanrui.baydea.com/sitemap.xml
