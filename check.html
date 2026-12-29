@@ -63,7 +63,7 @@
 </div></section>
 <section class="section tight"><div class="container"><div class="sec-head center reveal"><div class="eyebrow">CERTIFICATES / 证书体系说明</div><h2 class="h2">双证分设，<span class="blue">归属清晰</span></h2><p class="lead">证书只证明相应身份或专业聘任关系，不作其他用途。</p></div>
 <div class="grid g2">
-<article class="card glass reveal"><h3 class="h3">工作室成员证书</h3><p>《粤港澳大湾区樊瑞名校长工作室成员证书》由工作室（暨湾区教育研究院校长行动联盟）于 2027 年 1 月 9 日晚在湾区教育 2027 年会暨第二届“校长节”上颁授，证明成员身份与三年研修资格，不适用于暂不授证的通讯学员。</p></article>
+<article class="card glass reveal"><h3 class="h3">工作室成员证书</h3><p>《粤港澳大湾区樊瑞名校长工作室成员证书》由工作室（暨湾区教育研究院校长行动联盟）于 2027 年 1 月 9 日晚在湾区教育 2027 年会暨第二届“校长节”上颁授，面向正式入库的工作室成员（含核心成员与成员）颁授，证明成员身份与三年研修资格。</p></article>
 <article class="card glass reveal d1"><h3 class="h3">研究院研究员聘书</h3><p>《湾区（广东）数字经济研究院中小学数智教育专业委员会研究员聘书》由湾区（广东）数字经济研究院颁发，属公益性、荣誉性专业聘任，分特聘研究员、高级研究员、研究员三个等级，三年一聘、一年一评、可晋可续。</p></article>
 </div>
 <div class="article-body" style="max-width:860px;margin:26px auto 0"><p>两证分属两个发证主体，互不替代、互不授权、均不收费，不作为职称评审、岗位聘用、职务晋升、升学录取、资质认定或任何经济权益的依据。核验咨询可发送邮件至 <a href="mailto:fryg@163.com">fryg@163.com</a>，由秘书处核对编号与档案。</p></div>
@@ -116,7 +116,7 @@
         var ok=true;
         Object.keys(sel).forEach(function(k){
           if(sel[k]!=='all'){
-            var v=k==='role'?c.getAttribute('data-role'):(k==='region'?c.getAttribute('data-region'):c.getAttribute('data-stage'));
+            var v=c.getAttribute('data-'+k);
             if(v!==sel[k])ok=false;
           }
         });

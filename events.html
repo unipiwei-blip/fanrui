@@ -76,7 +76,7 @@
 <section class="section tight"><div class="container"><div class="sec-head center reveal"><div class="eyebrow">ANNUAL THEMES / 年度主题与日程框架</div><h2 class="h2">按年度主题滚动推进</h2><p class="lead">年度具体日程由秘书处提前发布，下表为按三年建设方案确定的年度主题与研修重点。</p></div>
 <div class="table-wrap glass reveal"><table class="tbl"><thead><tr><th>年度</th><th>年度主题</th><th>研修重点</th><th>重点活动形态</th><th>过程与成果要求</th></tr></thead><tbody>
 <tr><td>2027</td><td>启动筑基阶段</td><td>组建团队、明确方向、完善制度、制定规划，开展理论学习与现状调研，启动首批实践项目</td><td>启动仪式与颁证、首轮集中研修、驻校诊断、月度线上研讨</td><td>《三年专业成长规划》档案、首批项目方案、专题年度报告</td></tr>
-<tr><td>2028</td><td>深耕突破阶段</td><td>深化课堂、课程、评价与管理改革，培育典型案例，提炼实践模型，开展成果交流与区域推广</td><td>课例研磨工作坊、教材样章试教观摩、跨片区互访、公开分享</td><td>典型课例、课程方案、实践模型、中期成果交流</td></tr>
+<tr><td>2028</td><td>深耕突破阶段</td><td>深化课堂、课程、评价与管理改革，培育典型案例，提炼实践模型，开展成果交流与区域推广</td><td>课例研磨工作坊、教材样章试教观摩、校际互访、公开分享</td><td>典型课例、课程方案、实践模型、中期成果交流</td></tr>
 <tr><td>2029</td><td>总结升华阶段</td><td>系统梳理成果，形成理论表达与实践范式，完成考核评价，谋划后续发展，让成果持续生根</td><td>成果发布会、区域教研推广、开放校园交流、结业考核</td><td>成果集、案例集与研究报告、期满综合考核</td></tr>
 </tbody></table></div>
 </div></section>
@@ -141,7 +141,7 @@
         var ok=true;
         Object.keys(sel).forEach(function(k){
           if(sel[k]!=='all'){
-            var v=k==='role'?c.getAttribute('data-role'):(k==='region'?c.getAttribute('data-region'):c.getAttribute('data-stage'));
+            var v=c.getAttribute('data-'+k);
             if(v!==sel[k])ok=false;
           }
         });

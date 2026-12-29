@@ -156,7 +156,7 @@
         var ok=true;
         Object.keys(sel).forEach(function(k){
           if(sel[k]!=='all'){
-            var v=k==='role'?c.getAttribute('data-role'):(k==='region'?c.getAttribute('data-region'):c.getAttribute('data-stage'));
+            var v=c.getAttribute('data-'+k);
             if(v!==sel[k])ok=false;
           }
         });
