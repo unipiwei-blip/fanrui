@@ -48,12 +48,9 @@
   .glow-bg .g3{position:absolute;width:260px;height:200px;right:-80px;bottom:120px;border-radius:50%;background:rgba(226,21,127,.08);filter:blur(60px)}
   .hero{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;position:relative}
   .hero::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--blue),var(--cyan),var(--violet))}
-  .brand{display:flex;align-items:center;justify-content:center;gap:11px;padding:22px 22px 0;text-decoration:none}
-  .brand img{width:44px;height:44px;object-fit:contain;flex:none}
-  .brand .brand-txt{min-width:0;text-align:left}
-  .brand .brand-txt b{display:block;font-size:15.5px;font-weight:800;color:var(--ink-2)}
-  .brand .brand-txt span{display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
-  .avatar-ring{width:144px;height:144px;margin:24px auto 0;border-radius:50%;padding:4px;background:linear-gradient(135deg,var(--blue),var(--cyan));box-shadow:0 14px 32px rgba(26,107,255,.22)}
+  .brand{display:flex;align-items:center;justify-content:center;padding:24px 22px 0;text-decoration:none}
+  .brand img{width:64px;height:64px;object-fit:contain;display:block;flex:none}
+  .avatar-ring{width:144px;height:144px;margin:16px auto 0;border-radius:50%;padding:4px;background:linear-gradient(135deg,var(--blue),var(--cyan));box-shadow:0 14px 32px rgba(26,107,255,.22)}
   .avatar-ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;border:3px solid #fff}
   .hero-meta{text-align:center;padding:16px 20px 24px}
   .name{font-size:30px;font-weight:900;letter-spacing:.06em;margin-top:4px}
@@ -88,14 +85,18 @@
   .grad-text{background:linear-gradient(95deg,#0b47d6,#1a6bff 42%,#7a3ff2 78%,#d81b84);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
   .grad-text-sm{background:linear-gradient(95deg,#0b47d6,#1a6bff 50%,#6a3df0);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
   .studio-title{margin-bottom:14px}
-  .studio-panel{background:linear-gradient(145deg,#e3f0ff 0%,#eaf2ff 32%,#efe9ff 70%,#ffeaf5 100%);border:1px solid rgba(26,107,255,.22);box-shadow:0 22px 52px rgba(26,107,255,.15);position:relative;overflow:hidden}
-  .studio-panel::before{content:"";position:absolute;right:-50px;top:-50px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(122,75,255,.18),rgba(122,75,255,0) 70%);pointer-events:none}
-  .studio-panel::after{content:"";position:absolute;left:-60px;bottom:60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(55,194,255,.2),rgba(55,194,255,0) 70%);pointer-events:none}
-  .studio-panel>*{position:relative;z-index:1}
+  .studio-panel{background:linear-gradient(155deg,#ffe9e6 0%,#fff4df 18%,#eaf3ff 46%,#e8f8ef 76%,#e3f0ff 100%);border:1px solid rgba(26,107,255,.22);box-shadow:0 22px 52px rgba(26,107,255,.15);position:relative;overflow:hidden}
+  .studio-panel::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 12% 8%,rgba(230,57,53,.14),transparent 42%),radial-gradient(circle at 88% 12%,rgba(245,166,35,.16),transparent 42%),radial-gradient(circle at 90% 88%,rgba(26,107,255,.14),transparent 45%),radial-gradient(circle at 10% 86%,rgba(13,156,108,.13),transparent 42%);pointer-events:none;z-index:0}
+  .studio-panel>*{position:relative;z-index:2}
+  .studio-panel>.studio-wm{position:absolute;z-index:1;pointer-events:none;user-select:none;margin:0}
+  .studio-wm.wm-main{left:50%;top:50%;width:330px;height:330px;transform:translate(-50%,-50%);opacity:.2}
+  .studio-wm.wm-tl{left:-32px;top:-20px;width:145px;height:145px;transform:rotate(-32deg);opacity:.14}
+  .studio-wm.wm-br{right:-32px;bottom:-24px;width:145px;height:145px;transform:rotate(148deg);opacity:.14}
   .studio-panel p b{color:#0b47d6}
-  .studio-panel .stat{background:rgba(255,255,255,.86);border-color:rgba(26,107,255,.16);backdrop-filter:blur(6px)}
+  .nw{white-space:nowrap}
+  .studio-panel .stat{background:rgba(255,255,255,.80);border-color:rgba(26,107,255,.16);backdrop-filter:blur(4px)}
   .studio-panel .stat b{font-size:20px}
-  .studio-panel .topic{background:rgba(255,255,255,.88);border-color:rgba(26,107,255,.15);box-shadow:0 8px 20px rgba(26,107,255,.06);backdrop-filter:blur(6px)}
+  .studio-panel .topic{background:rgba(255,255,255,.82);border-color:rgba(26,107,255,.15);box-shadow:0 8px 20px rgba(26,107,255,.06);backdrop-filter:blur(4px);padding:14px 10px}
   .studio-panel .quote{background:linear-gradient(90deg,rgba(26,107,255,.14),rgba(122,75,255,.14),rgba(226,21,127,.12));border:1px solid rgba(26,107,255,.16);color:#0b47d6;font-size:13.5px;font-weight:800}
   .chips{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:16px}
   .chip{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.9);border:1px solid rgba(26,107,255,.10);border-radius:10px;padding:8px 11px;font-size:12.5px;font-weight:700;color:var(--ink-2)}
@@ -125,19 +126,13 @@
 
 <div class="wrap">
   <header class="hero">
-    <a class="brand" href="https://fanrui.baydea.com/">
-      <img src="assets/img/logo.svg" alt="樊瑞名校长工作室标识">
-      <div class="brand-txt">
-        <b>樊瑞名校长工作室</b>
-        <span>绿色高分 · 分数之上 · 无限关注人的发展</span>
-      </div>
+    <a class="brand" href="https://fanrui.baydea.com/" aria-label="进入樊瑞名校长工作室官网">
+      <img src="assets/img/logo-leaf.png" alt="樊瑞名校长工作室五色树叶标识">
     </a>
     <div class="avatar-ring"><img src="assets/img/avatar-fanrui.jpg" alt="樊瑞名校长工作室主理人樊瑞" width="144" height="144"></div>
     <div class="hero-meta">
       <div class="name">樊瑞</div>
-      <div class="role">樊瑞名校长工作室主理人</div>
-      <div class="org">粤港澳大湾区樊瑞名校长工作室</div>
-      <div class="slogan"><em>湾区潮涌，智启新程</em> · AI 赋能学校高质量发展</div>
+      <div class="role">主理人</div>
       <div class="hero-actions">
         <a class="hero-site" href="https://fanrui.baydea.com/" target="_blank" rel="noopener">🌐 进入工作室官网 ›</a>
         <a class="hero-site ghost" href="https://fanrui.baydea.com/about.html" target="_blank" rel="noopener">了解工作室</a>
@@ -154,11 +149,6 @@
     <a class="c-row" href="mailto:fryg@163.com">
       <div class="c-ico">✉️</div>
       <div class="c-main"><b>邮箱咨询</b><span>fryg@163.com</span></div>
-      <div class="c-arrow">›</div>
-    </a>
-    <a class="c-row" href="fanrui.vcf">
-      <div class="c-ico">📇</div>
-      <div class="c-main"><b>保存通讯录</b><span>一键保存名片到手机通讯录</span></div>
       <div class="c-arrow">›</div>
     </a>
   </section>
@@ -186,20 +176,23 @@
   <section class="section">
     <div class="section-head"><div class="eyebrow">STUDIO · 工作室介绍</div><h2 class="studio-title grad-text">大湾区公益性校长研修平台</h2></div>
     <div class="panel studio-panel">
+      <img class="studio-wm wm-main" src="assets/img/logo-leaf.png" alt="" aria-hidden="true" loading="lazy">
+      <img class="studio-wm wm-tl" src="assets/img/logo-leaf.png" alt="" aria-hidden="true" loading="lazy">
+      <img class="studio-wm wm-br" src="assets/img/logo-leaf.png" alt="" aria-hidden="true" loading="lazy">
       <p>粤港澳大湾区樊瑞名校长工作室由<b>主理人樊瑞</b>牵头、湾区教育研究院校长行动联盟支持，以「<b>AI 赋能学校高质量发展</b>」为主题，立足现场、重在实践、形成范式、辐射湾区，用三年时间建设有思想、有成果、有影响的校长研修共同体与数字教育研究共同体。</p>
       <p>工作室坚持公益定位，不收研修费用，实行「一人一案」跟踪培养；围绕五大研究专题，从课堂、成长、教师、管理与国际教育五个维度协同发力，形成可复制、可推广的实践成果。</p>
       <div class="stats">
         <div class="stat"><b class="grad-text-sm">39</b><span>年办学积淀</span></div>
         <div class="stat"><b class="grad-text-sm">5</b><span>大研究专题</span></div>
-        <div class="stat"><b class="grad-text-sm">3</b><span>年 2027—2029</span></div>
+        <div class="stat"><b class="grad-text-sm">3</b><span>年研修周期</span></div>
         <div class="stat"><b class="grad-text-sm">公益</b><span>不收研修费</span></div>
       </div>
       <div class="topics">
-        <div class="topic"><h3 class="grad-text-sm">智启课堂</h3><p>AI 赋能课堂教学变革，学为中心、精准学情诊断</p></div>
-        <div class="topic"><h3 class="grad-text-sm">智润成长</h3><p>AI 赋能学生综合素养成长，多元过程性评价</p></div>
-        <div class="topic"><h3 class="grad-text-sm">智成博雅</h3><p>AI 赋能教师专业发展，人机协同、专业进阶</p></div>
-        <div class="topic"><h3 class="grad-text-sm">智提品位</h3><p>AI 赋能学校管理品位提升，智慧治理与数据决策</p></div>
-        <div class="topic"><h3 class="grad-text-sm">智通世界</h3><p>AI 赋能国际教育多元创新，根深中国、盛开世界</p></div>
+        <div class="topic"><h3 class="grad-text-sm">智启课堂</h3><p><span class="nw">AI 赋能课堂教学变革，</span><br><span class="nw">学为中心、精准诊断</span></p></div>
+        <div class="topic"><h3 class="grad-text-sm">智润成长</h3><p><span class="nw">AI 赋能学生成长，</span><br><span class="nw">多元过程性评价</span></p></div>
+        <div class="topic"><h3 class="grad-text-sm">智成博雅</h3><p><span class="nw">AI 赋能教师发展，</span><br><span class="nw">人机协同、专业进阶</span></p></div>
+        <div class="topic"><h3 class="grad-text-sm">智提品位</h3><p><span class="nw">AI 赋能治理提品位，</span><br><span class="nw">智慧治理与数据决策</span></p></div>
+        <div class="topic"><h3 class="grad-text-sm">智通世界</h3><p><span class="nw">AI 赋能国际创新，</span><br><span class="nw">根深中国、盛开世界</span></p></div>
       </div>
       <div class="quote">AI 是时代赋予我们的工具，而人，永远是教育的目的。</div>
       <div class="chips">
