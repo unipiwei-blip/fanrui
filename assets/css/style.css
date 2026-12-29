@@ -658,6 +658,7 @@ table.tbl th,table.tbl td{text-align:center}
 
 
 
+
 /* ===== 樊瑞名校长工作室 定制样式（基于极站 GOSITE 设计体系） ===== */
 :root{--max:1280px}
 .nav .container{gap:16px;max-width:1360px;padding:0 22px}
@@ -817,6 +818,14 @@ table.kv th{width:190px;text-align:center;white-space:nowrap}
 .footer-contact a{color:#dbe9ff;font-weight:700}
 .footer-contact a:hover{color:#fff;text-decoration:underline}
 .footer-bottom{justify-content:center;text-align:center}
+.footer-qr-band{padding:20px 0 24px;border-top:1px solid rgba(255,255,255,.10);text-align:center}
+.footer-qr-band h4{font-size:14px;font-weight:900;color:#fff;margin:0 0 18px;text-align:center}
+.fqr-list{display:flex;flex-wrap:nowrap;justify-content:center;align-items:stretch;gap:24px;margin:0 auto}
+.fqr-card{flex:1 1 0;max-width:152px;background:rgba(255,255,255,.98);border-radius:18px;padding:11px 11px 12px;display:flex;flex-direction:column;align-items:center;text-align:center;box-shadow:0 12px 30px rgba(3,20,56,.26);border:1px solid rgba(255,255,255,.45)}
+.fqr-card img{width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;display:block;border-radius:10px;background:#fff}
+.fqr-card b{display:block;margin-top:10px;font-size:13.5px;font-weight:800;color:#0b3280;line-height:1.4;white-space:nowrap}
+.fqr-card span{display:block;margin-top:2px;font-size:11.5px;color:#5d7192;line-height:1.4;white-space:nowrap}
+@media(max-width:640px){.fqr-list{gap:12px}.fqr-card{padding:7px 7px 10px;border-radius:14px}.fqr-card b{font-size:12px;margin-top:8px}.fqr-card span{font-size:10.5px}}
 
 /* ---------- 资讯中心 ---------- */
 .news-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:28px}
